@@ -1,0 +1,51 @@
+.card {
+    width: 100px;
+    height: 140px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    cursor: pointer;
+    background-color: white;
+    user-select: none;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-value {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+
+.card-suit {
+    font-size: 32px;
+}
+
+.card-hearts .card-suit,
+.card-hearts .card-value {
+    color: #e74c3c;
+}
+
+.card-diamonds .card-suit,
+.card-diamonds .card-value {
+    color: #e74c3c;
+}
+
+.card-clubs .card-suit,
+.card-clubs .card-value {
+    color: #000;
+}
+
+.card-spades .card-suit,
+.card-spades .card-value {
+    color: #000;
+}

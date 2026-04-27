@@ -1,0 +1,15 @@
+.hand {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+    min-height: 160px;
+    align-items: center;
+}
+
+.empty-message {
+    font-size: 18px;
+    color: #7f8c8d;
+    font-style: italic;
+}
